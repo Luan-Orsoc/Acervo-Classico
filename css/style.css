@@ -1,0 +1,889 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root {
+    /* Paleta de Cores */
+    --cor-fundo: #333333; /* Fundo */
+    --cor-texto: #F8F5E6; /* Texto */
+    --cor-detalhe: #FFD700; /* Detalhes e Botões */
+    --cor-fundo-claro: #444444; /* Cor de contraste */
+
+    /* Fontes */
+    --fonte-principal: open sans, serif;
+    --fonte-secundaria: Roboto;
+}
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+/* Estilo para prevenir scroll em mobile, desnecessário sem JS, mas mantido para referência */
+.no-scroll {
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+section {
+    padding: 3rem 1rem; /* Padding vertical e horizontal para respiro */
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-family: var(--fonte-secundaria);
+    
+}
+
+/* Modificador 'btn-cta' (Principal) */
+.btn-cta {
+    background-color: var(--cor-fundo);
+    color: var(--cor-detalhe);
+    font-weight: bold;
+    border-style: solid;
+    border-color: var(--cor-detalhe);
+    border-width: 3px;
+    border-radius: 32px;
+    box-shadow: 6px 6px 16px var(--cor-detalhe);
+}
+
+.btn-cta:hover {
+    background-color: var(--cor-fundo-claro);
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background-color: var(--cor-fundo);
+    color: var(--cor-detalhe);
+    font-weight: bold;
+    border-style: solid;
+    border-color: var(--cor-detalhe);
+    border-width: 3px;
+    border-radius: 32px;
+    box-shadow: 6px 6px 16px var(--cor-detalhe);
+}
+
+.btn-secundario:hover {
+    background-color: var(--cor-fundo-claro);
+    transform: translateY(-2px);
+}
+
+
+/*
+TOPO
+*/
+.topo {
+    width: 100%;
+    height: auto;
+    background-color: var(--cor-fundo);
+    border-bottom: 1px solid var(--cor-fundo-claro);
+    opacity: 90%;
+    position: sticky; /* Fixo no topo */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 12px 12px 16px #000000b3;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Ajustado para desktop */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.logo {
+    width: 64px;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+}
+
+.nav-list{
+    color: #F8F5E6;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    font-weight: 600;
+    display: flex;
+    gap: 32px;
+    padding-left: 180px;
+}
+
+.nav-link:hover{
+    color: var(--cor-detalhe);
+    text-shadow: 2px 2px 8px var(--cor-detalhe);
+}
+
+/* NOVO: Estilo base para o ícone Material Symbols */
+.menu-icon {
+    font-size: 32px; /* Define o tamanho do ícone */
+    color: var(--cor-detalhe); /* Aplica a cor de detalhe */
+    transition: transform 0.3s ease-in-out; /* Adiciona transição para animação */
+    user-select: none; /* Impede que o ícone seja selecionado como texto */
+}
+
+.menu-toggle {
+    display: none; /* Escondido por padrão, só aparece no mobile */
+    /* Removida lógica antiga de flex-direction, width, height do ícone anterior */
+    width: auto; 
+    height: auto;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1002;
+    transform: rotate(0deg);
+    transition: .5s ease-in-out;
+}
+
+.lang-menu{
+    width: 140px;
+    position: relative;
+    
+}
+
+/* ESTILO PARA EXIBIR A BANDEIRA PRINCIPAL E ALINHAR */
+.dropbox-lang {
+    cursor: pointer;
+    display: flex; /* Transforma em flex para alinhar o ::before e o texto */
+    align-items: center; /* Centraliza verticalmente */
+    line-height: normal;
+    padding: 0;
+}
+
+/* BASE PARA O ÍCONE NO dropbox-lang */
+.dropbox-lang:before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 32px;
+    background-size: cover; /* Garante que a bandeira caiba */
+}
+
+/* REGRAS DE ÍCONE DINÂMICO - CONTROLADO PELO JS ADICIONANDO/REMOVENDO CLASSES */
+.lang-pt:before {
+    background-image: url(../assets/icons/brazil-icon.png);
+}
+.lang-us:before {
+    background-image: url(../assets/icons/united-kingdom-icon.png);
+}
+.lang-es:before {
+    background-image: url(../assets/icons/spanish-icon.png);
+}
+
+.lang-menu ul{
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo-claro);
+    border: 1px solid var(--cor-detalhe);
+    box-shadow: 0px 1px 8px var(--cor-detalhe);
+    display: none;
+    position: absolute;
+    top: 32px;
+    left: 0px;
+    right: 0px;
+}
+
+.lang-menu ul li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lang-menu ul li a{
+    width: 150px;
+    display: block;
+    padding: 4px;
+}
+
+/* ESTILO DOS ÍCONES NO DROPDOWN MENU */
+.lang-menu ul li a:before{
+    content:'' ;
+    display: inline-block;
+    width:32px;
+    height: 32px;
+    margin-right: 4px;
+    vertical-align: middle;  
+    background-size: cover; /* Garante que a bandeira caiba */
+}
+
+.lang-menu ul li a:hover{
+    color: var(--cor-detalhe);
+    cursor: pointer;
+}
+
+.us:before {
+    background-image: url(../assets/icons/united-kingdom-icon.png);
+}
+.es:before {
+    background-image: url(../assets/icons/spanish-icon.png);
+}
+.pt:before {
+    background-image: url(../assets/icons/brazil-icon.png);
+}
+
+.lang-menu:hover ul {
+    display: block;
+}
+
+.user {
+    width: 42px;
+    height: auto;
+}
+
+.user:hover{
+    cursor: pointer;
+    border-radius: 32px;
+    box-shadow: 2px 2px 10px 2px var(--cor-detalhe);
+}
+
+/*
+HERO SECTION
+*/
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 80vh; /* Altura mínima para ocupar a maior parte da tela */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 32px 0 16px 10px var(--cor-fundo);
+}
+
+/* Imagem de Fundo */
+.img-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    opacity: 0.3; 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 900px;
+    padding: 2rem;
+}
+
+.hat-hero {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--cor-detalhe);
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/*
+SECTION AULAS
+*/
+.aulas {
+    background-color: var(--cor-fundo-claro); /* Cor de contraste */
+    box-shadow: inset 0 16px 16px var(--cor-fundo);
+    text-align: center;
+}
+
+.hat-aulas {
+    font-size: 2rem;
+    color: var(--cor-detalhe);
+    margin-bottom: 2.5rem;
+}
+
+/* Container que usa Grid para os cards */
+.aulas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.card-aula {
+    background-color: var(--cor-fundo);
+    border-radius: 24px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid var(--cor-detalhe);
+    /* border-color:  var(--cor-detalhe); */
+}
+
+.card-aula:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px #00000080;
+    cursor: pointer;
+}
+
+.img-card-aula {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+}
+
+.title-card-aula {
+    justify-content: center;
+    padding: 1rem;
+    font-size: 1.1rem;
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+
+/*
+SEÇÃO LIVROS 
+*/
+.livros {
+    text-align: center;
+    height: 600px;
+    box-shadow: 32px 0 16px 10px var(--cor-fundo);
+}
+
+.hat-livros {
+    font-size: 2rem;
+    color: var(--cor-detalhe);
+    margin-bottom: 2.5rem;
+}
+
+.livros-content {
+    max-width: 1200px;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 0 auto;
+    gap: 2rem;
+    text-align: left;
+}
+
+.img-livros-container {
+    height: 600px;
+    max-width: 600px;
+    margin-left: -4rem;
+    padding-top: 2rem;
+    flex-shrink: 0; /*Impede que a imagem encolha muito */
+}
+
+.text-livros-container {
+    gap: 32;
+    padding-top: 4rem;
+    
+}
+
+.livros-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.livros-text {
+    margin-bottom: 4rem;
+}
+
+/*
+ * SECTION CLUBE DO LIVRO
+*/
+.clube {
+    background-color: var(--cor-fundo-claro);
+    text-align: center;
+    box-shadow: inset 0 16px 16px var(--cor-fundo);
+}
+
+.hat-clube {
+    font-size: 2rem;
+    color: var(--cor-detalhe);
+    margin-bottom: 2.5rem;
+}
+
+.main-clube {
+    display: flex;
+    flex-direction: column; /* Coluna em mobile */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.img-clube-container {
+    /* max-width: 800px; */
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 4px 4px 16px #000000b3;
+}
+
+.img-clube {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid var(--cor-detalhe);
+}
+
+.clube-beneficios {
+    text-align: center;
+}
+
+.clube-subtitle {
+    color: var(--cor-detalhe);
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Grid para os itens de benefício */
+.clube-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 1 coluna em mobile */
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.beneficio-item {
+    background-color: var(--cor-fundo);
+    padding: 1.5rem;
+    border: 1px solid var(--cor-detalhe);
+    border-radius: 24px;
+    max-width: 400px;
+}
+
+.beneficio-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--cor-detalhe);
+}
+
+.icon{
+    height: 100px;
+    width: auto;
+    display: block;
+    margin-left: 37%;
+}
+.beneficio-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.beneficio-description{
+    text-align: center;
+}
+
+.clube-btn-cta {
+    width: 50%;
+    text-align: center;
+    justify-content: center;
+}
+
+/*
+FOOTER
+*/
+.rodape {
+    width: 100%;
+    height: auto;
+    background-color: var(--cor-fundo);
+    border-top: 1px solid var(--cor-fundo-claro);
+    padding: 2rem 1rem;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.9rem;
+    box-shadow: 32px 0 16px 10px var(--cor-fundo);
+}
+
+.rodape-links {
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.rodape-nav {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.rodape-item:hover {
+    color: var(--cor-detalhe);
+    text-shadow: 2px 2px 8px var(--cor-detalhe);
+}
+
+.line{
+    width: 30%;
+    border: none;
+    border-bottom: 1px solid var(--cor-detalhe);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+
+}
+
+.img-rodape-container{
+    max-height: auto;
+    max-width: auto;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 1.5rem;
+    padding-top: 2rem;
+}
+ .rodape-icon{
+    max-height: 56px;
+    max-width: 56px;
+ }
+ .rodape-icon1{
+    max-height: 48px;
+    max-width: 48px;
+ }
+
+ .copyright{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+ }
+
+.rodape-copyright {
+    flex-wrap: wrap;
+    justify-content: center;
+    color: #aaaaaa;
+    padding-top: 2rem; 
+}
+
+
+/*
+ * ==========================================
+ * MEDIA QUERIES PARA RESPONSIVIDADE
+ * ==========================================
+ */
+
+/* MOBILE (Até 767px) */
+@media (max-width: 767px) {
+    
+    /* TOPO / NAVBAR */
+    .navbar {
+        justify-content: space-between; 
+        padding: 10px 1rem;
+    }
+    
+    .logo {
+        width: 48px; 
+    }
+
+    /* NOVO ESTILO: Mostra o ícone Material Symbols */
+    .menu-toggle {
+        display: block; 
+    }
+    
+    /* NOVO ESTILO: Animação de rotação do ícone quando o menu está aberto */
+    #menu-toggle-checkbox:checked + .menu-toggle .menu-icon {
+        transform: rotate(90deg); /* Animação simples de rotação */
+    }
+
+    /* NOVO ESTILO: Menu em tela cheia (overlay) */
+    /* Usa o seletor ~ (irmão geral) pois o nav vem depois do checkbox */
+    .menu {
+        display: flex; 
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: 0; /* Coloca o menu do lado direito para deslizar para a esquerda */
+        width: 100%;
+        height: 100%;
+        background-color: var(--cor-fundo); 
+        opacity: 0.98;
+        z-index: 1001;
+        /* Esconde o menu para a direita */
+        transform: translateX(100%); 
+        transition: transform 0.4s ease-in-out;
+        padding-top: 80px; 
+    }
+
+    /* NOVO ESTILO: Lógica de abertura do menu (CSS-only) */
+    #menu-toggle-checkbox:checked ~ .menu {
+        transform: translateX(0); /* Mostra o menu quando o checkbox está marcado */
+    }
+
+    .nav-list{
+        flex-direction: column; 
+        text-align: center;
+        padding: 0;
+        gap: 1.5rem;
+    }
+    
+    .nav-link {
+        font-size: 1.5rem;
+        padding: 0.5rem 0;
+        display: block;
+        border-bottom: 1px solid var(--cor-fundo-claro);
+    }
+
+    /* Oculta elementos de desktop em mobile */
+    .lang-menu,
+    .user {
+        display: none; 
+    }
+
+
+    /* HERO SECTION */
+    .hero-section {
+        min-height: 60vh; 
+        align-items: flex-end; 
+        padding-bottom: 3rem;
+    }
+    
+    .hero-content {
+        padding: 1rem;
+    }
+    
+    .hat-hero {
+        font-size: 1.8rem; 
+    }
+    
+    .hero-text {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* SECTION AULAS (Grid de cards) */
+    .aulas-grid {
+        grid-template-columns: 1fr; /* 1 coluna em mobile */
+    }
+
+    /* SECTION LIVROS */
+    .livros {
+        height: auto; 
+        padding: 3rem 1rem;
+    }
+    
+    .livros-content {
+        flex-direction: column; 
+        text-align: center;
+    }
+    
+    .img-livros-container {
+        height: auto; 
+        max-width: 100%;
+        margin-left: 0;
+        padding-top: 0;
+    }
+    
+    .img-livros {
+        max-width: 300px; 
+        margin: 0 auto;
+    }
+    
+    .text-livros-container {
+        padding-top: 1rem;
+        text-align: center;
+    }
+    
+    .livros-text {
+        margin-bottom: 2rem;
+    }
+    
+    /* SECTION CLUBE DO LIVRO */
+    .main-clube {
+        flex-direction: column; 
+    }
+    
+    .clube-list {
+        grid-template-columns: 1fr; /* 1 coluna em mobile */
+        padding: 0 1rem;
+    }
+    
+    .beneficio-item {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    
+    .clube-btn-cta {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .icon{
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    /* FOOTER */
+    .rodape-nav {
+        gap: 0.5rem 1rem; 
+        flex-direction: column; 
+    }
+    
+    .copyright {
+        flex-direction: column; 
+        gap: 0.5rem;
+        padding-top: 1rem;
+    }
+    
+    .rodape-copyright {
+        padding-top: 0.5rem;
+    }
+
+    .line{
+        display: none;
+    }
+}
+
+/* TABLET (Min 768px e Max 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    
+    /* TOPO / NAVBAR */
+    /* Esconde o menu hamburguer em tablet/desktop */
+    .menu-toggle {
+        display: none; 
+    }
+
+    .nav-list {
+        padding-left: 50px; 
+    }
+    
+    /* SECTION LIVROS */
+    .livros {
+        height: auto;
+    }
+    
+    .livros-content {
+        flex-direction: column; 
+        text-align: center;
+    }
+    
+    .img-livros-container {
+        max-width: 400px;
+        margin: 0 auto; 
+        padding-top: 1rem;
+        height: auto;
+    }
+
+    .text-livros-container {
+        padding-top: 2rem;
+        text-align: center;
+    }
+    
+    /* SECTION CLUBE DO LIVRO */
+    .main-clube {
+        flex-direction: column; 
+    }
+    
+    .clube-list {
+        grid-template-columns: 1fr 1fr; /* 2 colunas para tablets */
+        padding: 0 1rem;
+    }
+    
+    .clube-btn-cta {
+        width: 40%;
+        margin: 0 auto;
+    }
+    
+    .icon {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .line{
+        display: none;
+    }
+    
+    /* FOOTER */
+    .rodape-nav {
+        gap: 1.5rem;
+        flex-wrap: wrap; 
+    }
+}
+
+/* DESKTOP (Min 1024px) */
+@media (min-width: 1024px) {
+    
+    /* NOVO ESTILO: Garante que o menu toggle esteja escondido no desktop */
+    .menu-toggle,
+    #menu-toggle-checkbox {
+        display: none !important; 
+    }
+
+    /* NOVO ESTILO: Garante que o menu esteja visível e estático no desktop */
+    .menu {
+        display: flex !important; /* Força a exibição */
+        position: static;
+        transform: none;
+        padding-top: 0;
+        height: auto;
+    }
+
+    /* TOPO / NAVBAR - Restaura o layout original desktop */
+    .navbar {
+        justify-content: space-between;
+    }
+    
+    /* SECTION LIVROS - Restaura o layout original desktop */
+    .livros {
+        height: 600px;
+    }
+
+    .livros-content {
+        flex-direction: row-reverse;
+        text-align: left;
+    }
+    
+    .img-livros-container {
+        margin-left: -4rem;
+        padding-top: 2rem;
+        max-width: 600px;
+    }
+
+    .text-livros-container {
+        padding-top: 4rem;
+    }
+    
+    /* FOOTER */
+    .copyright {
+        flex-direction: row;
+    }
+    
+}

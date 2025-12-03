@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="site-title" data-key="title">Acervo Clássico</title>
+    <link rel="stylesheet" href=".//css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+    <header class="topo">
+        <div class="navbar">
+            <img src=".//assets/image/img-logo.png" alt="" class="logo">
+            
+            <input type="checkbox" id="menu-toggle-checkbox" class="menu-checkbox" hidden>
+            
+            <label for="menu-toggle-checkbox" class="menu-toggle">
+                <span class="material-symbols-outlined menu-icon">
+                    menu
+                </span>
+            </label>
+            
+            <nav class="menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link" data-key="nav_inicio">Inicio</a></li>
+                    <li class="nav-item"><a href="#aulas" class="nav-link" data-key="nav_aulas">Aulas</a></li>
+                    <li class="nav-item"><a href="#livros" class="nav-link" data-key="nav_livros">Livros</a></li>
+                    <li class="nav-item"><a href="#clube" class="nav-link" data-key="nav_clube">Clube do Livro</a></li>
+                </ul>
+            </nav>
+            
+            <div class="lang-menu">
+                <div class="dropbox-lang lang-pt" data-key="lang_pt">Português</div>
+                <ul>
+                    <li>
+                        <a class="pt lang-switch" data-lang="pt" data-key="lang_pt">Português</a>
+                    </li>
+                    <li>
+                        <a class="us lang-switch" data-lang="us" data-key="lang_us">Inglês</a>
+                    </li>
+                    <li>
+                        <a class="es lang-switch" data-lang="es" data-key="lang_es">Espanhol</a>
+                    </li>
+                </ul>
+            </div>
+            <img src="./assets/icons/user-icon.png" alt="" class="user">
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hat-hero" data-key="hero_hat">Do Jardim à Coroa: A Ascensão do Primeiro Imperador</h1>
+                <p class="hero-text" data-key="hero_text">Desvende a história de Sargão, O Grande, o homem que unificou a Mesopotâmia há mais de 4.300 anos e estabeleceu o modelo de poder seguido por todos os impérios. </p>
+                <a href="#" class="btn btn-cta" data-key="hero_cta">ACESSAR AGORA</a>
+            </div>
+            <div class="img-hero" style="background-image: url(.//assets/image/img-hero.png);"></div>
+        </section>
+
+        <section id="aulas" class="aulas">
+            <h2 class="hat-aulas" data-key="aulas_hat">AULAS</h2>
+            <div class="aulas-grid">
+                
+                <article class="card-aula">
+                    <img src=".//assets/image/img-roma.png" alt="Roma Antiga" class="img-card-aula">
+                    <h3 class="title-card-aula" data-key="aula1_title">Roma: Da República ao Império.</h3>
+                </article>
+
+                <article class="card-aula">
+                    <img src=".//assets/image/img-acadia.png" alt="Zigurate na Mesopotâmia" class="img-card-aula">
+                    <h3 class="title-card-aula" data-key="aula2_title">Mesopotâmia: A Criação da Escrita e as Cidades-Estados.</h3>
+                </article>
+                
+                <article class="card-aula">
+                    <img src="./assets/image/img-grecia.png" alt="Acropolis em Atenas" class="img-card-aula">
+                    <h3 class="title-card-aula" data-key="aula3_title">Grécia Antiga: Democracia, Mitologia e Alexandre, O Grande.</h3>
+                </article>
+
+                <article class="card-aula">
+                    <img src="./assets/image/img-revolucao-francesa.png" alt="Revolução Francesa" class="img-card-aula">
+                    <h3 class="title-card-aula" data-key="aula4_title">França: O Período Medieval, O Iluminismo e os Palácios.</h3>
+                </article>
+            </div>
+            <a href="#" class="btn btn-secundario" data-key="aulas_ver_mais">Ver Mais</a>
+        </section>
+
+        <section id="livros" class="livros">
+            <h2 class="hat-livros" data-key="livros_hat">Livros</h2>
+            <div class="livros-content">
+                
+                <div class="img-livros-container">
+                    <img src="./assets/image/img-livros.png" alt="Capas de Apologia de Sócrates, A República de Platão e Ética a Nicômaco" class="img-livros">
+                </div>
+                
+                <div class="text-livros-container">
+                 <h3 class="livros-subtitle" data-key="livros_subtitle">O Fundamento: Apologia, República e Ética - A Coleção que Define a Civilização.</h3>
+                 <p class="livros-text" data-key="livros_text">Se você busca as raízes da moralidade, da política e da busca pela vida plena, esta é a sua jornada essencial.Estes três livros não são apenas clássicos; são a planta baixa de como pensamos, julgamos e estruturamos a sociedade até hoje.</p>
+                    <a href="#" class="btn btn-cta" data-key="livros_cta">ACESSAR A COLEÇÃO COMPLETA AGORA</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="clube" class="clube">
+            <h2 class="hat-clube" data-key="clube_hat">CLUBE DO LIVRO</h2>
+            <div class="main-clube">
+                
+                <div class="img-clube-container">
+                    <img src="./assets/image/img-club.png" alt="Três Filósofos Gregos" class="img-clube">
+                </div>
+
+                <div class="clube-beneficios">
+                    <h3 class="clube-subtitle" data-key="clube_subtitle">O QUE VOCÊ GANHA AO FAZER PARTE?</h3>
+                    
+                    <ul class="clube-list">
+                        <li class="beneficio-item">
+                            <span class="beneficio-icon"><img src="./assets/icons/ancient-scroll-icon.png" alt="" class="icon"></span>
+                            <h4 class="beneficio-title" data-key="clube_beneficio1_title">Roteiro de Leitura</h4>
+                            <p class="beneficio-description" data-key="clube_beneficio1_desc">Receba guias, contextos históricos e materiais de apoio que transformam livros complexos em leituras fluidas.</p>
+                        </li>
+
+                        <li class="beneficio-item">
+                            <span class="beneficio-icon"><img src="./assets/icons/temple-icon.png" alt="" class="icon"></span>
+                            <h4 class="beneficio-title" data-key="clube_beneficio2_title">Comunidade Exclusiva</h4>
+                            <p class="beneficio-description" data-key="clube_beneficio2_desc">Conecte-se com um grupo de leitores apaixonados e intelectuais com interesses afins.</p>
+                        </li>
+
+                        <li class="beneficio-item">
+                            <span class="beneficio-icon"><img src="./assets/icons/stone-icon.png" alt="" class="icon"></span>
+                            <h4 class="beneficio-title" data-key="clube_beneficio3_title">Debates Profundos</h4>
+                            <p class="beneficio-description" data-key="clube_beneficio3_desc">Não leia apenas. Participe de encontros mensais moderados por um especialista para explorar cada detalhe da obra.</p>
+                        </li>
+
+                        <li class="beneficio-item">
+                            <span class="beneficio-icon"><img src="./assets/icons/pillar-icon.png" alt="" class="icon"></span>
+                            <h4 class="beneficio-title" data-key="clube_beneficio4_title">Novas Perspectivas</h4>
+                            <p class="beneficio-description" data-key="clube_beneficio4_desc">Descubra interpretações únicas sobre Sócrates, Platão e Aristóteles, enriquecendo seu conhecimento.</p>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-cta clube-btn-cta" data-key="clube_cta">ACESSE O CLUBE AGORA</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-links">
+            <nav class="rodape-nav">
+            <a href="#inicio" class="rodape-item" data-key="nav_inicio">Início</a>
+            <a href="#aulas" class="rodape-item" data-key="nav_aulas">Aulas</a>
+            <a href="#livros" class="rodape-item" data-key="nav_livros">Livros</a>
+            <a href="#clube" class="rodape-item" data-key="nav_clube">Clube do Livro</a>
+            </nav>
+            
+        </div>
+
+        <div class="img-rodape-container">
+            <hr class="line">
+            <img src="./assets/icons/gmail-icon.png" alt="" class="rodape-icon">
+            <img src=".//assets/icons/facebook-icon.png" alt="" class="rodape-icon1">
+            <img src="./assets/icons/instagram-icon.png" alt="" class="rodape-icon1">
+            <img src="./assets/icons/youtube-icon.png" alt="" class="rodape-icon">
+            <hr class="line">
+        </div>
+
+        <div class="copyright">
+            <p class="rodape-copyright" data-key="footer_politica">Política de Privacidade</p>
+            <p class="rodape-copyright" data-key="footer_termos">Termos de Uso</p>
+            <p class="rodape-copyright" data-key="footer_cookies">Política de Cookies</p>
+            <p class="rodape-copyright">Copyright© 2025 ACERVO CLÁSSICO</p>
+        </div>
+        
+    </footer>
+
+<script>
+    const translations = {
+        "title": { "pt": "Acervo Clássico", "us": "Classic Collection", "es": "Acervo Clásico" },
+        "nav_inicio": { "pt": "Início", "us": "Home", "es": "Inicio" },
+        "nav_aulas": { "pt": "Aulas", "us": "Classes", "es": "Clases" },
+        "nav_livros": { "pt": "Livros", "us": "Books", "es": "Libros" },
+        "nav_clube": { "pt": "Clube do Livro", "us": "Book Club", "es": "Club de Lectura" },
+        "lang_pt": { "pt": "Português", "us": "Portuguese", "es": "Portugués" },
+        "lang_us": { "pt": "Inglês", "us": "English", "es": "Inglés" },
+        "lang_es": { "pt": "Espanhol", "us": "Spanish", "es": "Español" },
+        "hero_hat": { "pt": "Do Jardim à Coroa: A Ascensão do Primeiro Imperador", "us": "From the Garden to the Crown: The Rise of the First Emperor", "es": "Del Jardín a la Corona: El Ascenso del Primer Emperador" },
+        "hero_text": { "pt": "Desvende a história de Sargão, O Grande, o homem que unificou a Mesopotâmia há mais de 4.300 anos e estabeleceu o modelo de poder seguido por todos os impérios. ", "us": "Unravel the story of Sargon the Great, the man who unified Mesopotamia over 4,300 years ago and established the model of power followed by all empires. ", "es": "Descubre la historia de Sargón, el Grande, el hombre que unificó Mesopotamia hace más de 4,300 años y estableció el modelo de poder seguido por todos los imperios. " },
+        "hero_cta": { "pt": "ACESSAR AGORA", "us": "ACCESS NOW", "es": "ACCEDER AHORA" },
+        "aulas_hat": { "pt": "AULAS", "us": "CLASSES", "es": "CLASES" },
+        "aula1_title": { "pt": "Roma: Da República ao Império.", "us": "Rome: From Republic to Empire.", "es": "Roma: De la República al Imperio." },
+        "aula2_title": { "pt": "Mesopotâmia: A Criação da Escrita e as Cidades-Estados.", "us": "Mesopotamia: The Creation of Writing and the City-States.", "es": "Mesopotamia: La Creación de la Escritura y las Ciudades-Estado." },
+        "aula3_title": { "pt": "Grécia Antiga: Democracia, Mitologia e Alexandre, O Grande.", "us": "Ancient Greece: Democracy, Mythology, and Alexander the Great.", "es": "Antigua Grecia: Democracia, Mitología y Alejandro Magno." },
+        "aula4_title": { "pt": "França: O Período Medieval, O Iluminismo e os Palácios.", "us": "France: The Medieval Period, The Enlightenment, and The Palaces.", "es": "Francia: El Período Medieval, La Ilustración y los Palacios." },
+        "aulas_ver_mais": { "pt": "Ver Mais", "us": "View More", "es": "Ver Más" },
+        "livros_hat": { "pt": "Livros", "us": "BOOKS", "es": "LIBROS" },
+        "livros_subtitle": { "pt": "O Fundamento: Apologia, República e Ética - A Coleção que Define a Civilização.", "us": "The Foundation: Apology, Republic, and Ethics - The Collection That Defines Civilization.", "es": "El Fundamento: Apología, República y Ética - La Colección que Define la Civilización." },
+        "livros_text": { "pt": "Se você busca as raízes da moralidade, da política e da busca pela vida plena, esta é a sua jornada essencial.Estes três livros não são apenas clássicos; são a planta baixa de como pensamos, julgamos e estruturamos a sociedade até hoje.", "us": "If you are looking for the roots of morality, politics, and the pursuit of the full life, this is your essential journey.These three books are not just classics; they are the blueprint for how we think, judge, and structure society to this day.", "es": "Si buscas las raíces de la moralidade, la política y la búsqueda de la vida plena, este es tu viaje esencial.Estos tres libros no son solo clásicos; son el plano de cómo pensamos, juzgamos y estructuramos la sociedad hasta hoy." },
+        "livros_cta": { "pt": "ACESSAR A COLEÇÃO COMPLETA AGORA", "us": "ACCESS THE COMPLETE COLLECTION NOW", "es": "ACCEDE A LA COLECCIÓN COMPLETA AHORA" },
+        "clube_hat": { "pt": "CLUBE DO LIVRO", "us": "BOOK CLUB", "es": "CLUB DE LECTURA" },
+        "clube_subtitle": { "pt": "O QUE VOCÊ GANHA AO FAZER PARTE?", "us": "WHAT DO YOU GAIN BY JOINING?", "es": "¿QUÉ GANAS AL FORMAR PARTE?" },
+        "clube_beneficio1_title": { "pt": "Roteiro de Leitura", "us": "Reading Roadmap", "es": "Guía de Lectura" },
+        "clube_beneficio1_desc": { "pt": "Receba guias, contextos históricos e materiais de apoio que transformam livros complexos em leituras fluidas.", "us": "Receive guides, historical contexts, and supporting materials that transform complex books into fluid readings.", "es": "Recibe guías, contextos históricos y materiales de apoyo que transformam libros complejos en lecturas fluidas." },
+        "clube_beneficio2_title": { "pt": "Comunidade Exclusiva", "us": "Exclusive Community", "es": "Comunidad Exclusiva" },
+        "clube_beneficio2_desc": { "pt": "Conecte-se com um grupo de leitores apaixonados e intelectuais com interesses afins.", "us": "Connect with a group of passionate readers and intellectuals with similar interests.", "es": "Conéctate con un grupo de lectores apasionados e intelectuales con intereses afines." },
+        "clube_beneficio3_title": { "pt": "Debates Profundos", "us": "Deep Debates", "es": "Debates Profundos" },
+        "clube_beneficio3_desc": { "pt": "Não leia apenas. Participe de encontros mensais moderados por um especialista para explorar cada detalhe da obra.", "us": "Don't just read. Participate in monthly meetings moderated by an expert to explore every detail of the work.", "es": "No solo leas. Participa en encuentros mensuales moderados por un experto para explorar cada detalle de la obra." },
+        "clube_beneficio4_title": { "pt": "Novas Perspectivas", "us": "New Perspectives", "es": "Nuevas Perspectivas" },
+        "clube_beneficio4_desc": { "pt": "Descubra interpretações únicas sobre Sócrates, Platão e Aristóteles, enriquecendo seu conhecimento.", "us": "Discover unique interpretations of Socrates, Plato, and Aristotle, enriching your knowledge.", "es": "Descubre interpretaciones únicas sobre Sócrates, Platón y Aristóteles, enriqueciendo tu conocimiento." },
+        "clube_cta": { "pt": "ACESSE O CLUBE AGORA", "us": "ACCESS THE CLUB NOW", "es": "ACCEDE AL CLUB AHORA" },
+        "footer_politica": { "pt": "Política de Privacidade", "us": "Privacy Policy", "es": "Política de Privacidad" },
+        "footer_termos": { "pt": "Termos de Uso", "us": "Terms of Use", "es": "Términos de Uso" },
+        "footer_cookies": { "pt": "Política de Cookies", "us": "Cookie Policy", "es": "Política de Cookies" }
+    };
+
+    /**
+     * Alterna o ícone do menu hambúrguer entre 'menu' e 'close'
+     * com base no estado do checkbox e atualiza o aria-label para A11Y.
+     */
+    function toggleMenuIcon() {
+        const checkbox = document.getElementById('menu-toggle-checkbox');
+        const iconElement = document.querySelector('.menu-icon');
+        
+        if (!checkbox || !iconElement) return;
+
+        if (checkbox.checked) {
+            iconElement.textContent = 'close'; // Ícone de fechar
+            iconElement.setAttribute('aria-label', 'Fechar menu');
+        } else {
+            iconElement.textContent = 'menu'; // Ícone de menu
+            iconElement.setAttribute('aria-label', 'Abrir menu');
+        }
+    }
+
+    /**
+     * Alterna o idioma do site (tradução e bandeira) com base na chave de idioma fornecida.
+     * @param {string} lang - O código do novo idioma ('pt', 'us' ou 'es').
+     */
+    function switchLanguage(lang) {
+        // 1. Atualizar a tag HTML 'lang'
+        document.documentElement.lang = lang;
+
+        // 2. Atualiza a bandeira e o texto do seletor principal (EXPLICITAMENTE)
+        const dropboxLang = document.querySelector('.dropbox-lang');
+        if (dropboxLang) {
+            // Remove todas as classes de idioma (lang-pt, lang-us, lang-es)
+            dropboxLang.classList.remove('lang-pt', 'lang-us', 'lang-es');
+            // Adiciona a nova classe, que o CSS usará para exibir a bandeira correta
+            dropboxLang.classList.add(`lang-${lang}`);
+
+            // O texto do dropbox deve ser o nome da língua no idioma selecionado
+            const langKey = 'lang_' + lang;
+            if (translations[langKey] && translations[langKey][lang]) {
+                 dropboxLang.textContent = translations[langKey][lang];
+            }
+        }
+        
+        // 3. Traduzir o título do site
+        const titleElement = document.getElementById('site-title');
+        const titleKey = titleElement ? titleElement.getAttribute('data-key') : 'title';
+        if (titleElement && translations[titleKey] && translations[titleKey][lang]) {
+            document.title = translations[titleKey][lang];
+        } else {
+            document.title = translations['title'][lang];
+        }
+
+        // 4. Traduzir todos os elementos com data-key, EXCLUINDO o seletor principal.
+        const translatableElements = document.querySelectorAll('[data-key]');
+        translatableElements.forEach(element => {
+            // PULA O ELEMENTO DE SELEÇÃO PRINCIPAL (dropboxLang) para evitar sobrescrever a tradução correta.
+            if (element === dropboxLang) {
+                return;
+            }
+
+            const key = element.getAttribute('data-key');
+            if (translations[key] && translations[key][lang]) {
+                // Aplica a tradução a todos os outros elementos, incluindo os links do dropdown (lang-switch)
+                element.textContent = translations[key][lang];
+            }
+        });
+    }
+
+    // 5. Adicionar event listeners aos botões de troca de idioma e ao checkbox do menu após o carregamento do DOM
+    document.addEventListener('DOMContentLoaded', () => {
+        const langSwitches = document.querySelectorAll('.lang-switch');
+        langSwitches.forEach(switchElement => {
+            switchElement.addEventListener('click', (event) => {
+                event.preventDefault();
+                const newLang = switchElement.getAttribute('data-lang');
+                switchLanguage(newLang);
+            });
+        });
+
+        // Event Listener para o checkbox do menu para trocar o ícone (JavaScript)
+        const checkbox = document.getElementById('menu-toggle-checkbox');
+        if (checkbox) {
+            checkbox.addEventListener('change', toggleMenuIcon);
+        }
+
+        // Define o ícone inicial e o idioma inicial ao carregar (Padrão: pt)
+        toggleMenuIcon(); // Define o ícone inicial ('menu')
+        const initialLang = document.documentElement.lang.split('-')[0].toLowerCase() || 'pt';
+        switchLanguage(initialLang);
+    });
+</script>
+
+</body>
+</html>
